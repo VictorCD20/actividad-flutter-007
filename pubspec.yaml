@@ -28,7 +28,7 @@ dependencies:
   # include the todos_repository package
   todos_repository:
     path: packages/todos_repository
-  uuid: ^4.5.1
+  uuid: ^4.5.2
   shared_preferences: ^2.5.3
 
 dev_dependencies:
