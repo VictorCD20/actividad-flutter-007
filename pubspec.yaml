@@ -21,7 +21,7 @@ dependencies:
   # include the local_storage_todos_api package
   local_storage_todos_api:
     path: packages/local_storage_todos_api
-  meta: ^1.16.0
+  meta: ^1.17.0
   # include the todos_api package
   todos_api:
     path: packages/todos_api
